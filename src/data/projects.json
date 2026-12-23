@@ -1,0 +1,76 @@
+[
+  {
+    "category": "Personal Projects",
+    "projectScreenshot": "projects/mlcom.png",
+    "projectTitle": "MartinLefebvre.com",
+    "projectTechnologies": ["ReactJS", "TypeScript", "React Router"],
+    "projectDescription": "(This Website) A personal portfolio website built with ReactJS and React Router to showcase my skills, projects, and experience as a full-stack developer.",
+    "projectGithubUrl": "mlfbvr/website_react"
+  },
+  {
+    "category": "Personal Projects",
+    "projectScreenshot": "projects/loghook.png",
+    "projectTitle": "LogHook",
+    "projectTechnologies": ["Typescript", "NextJS", "MySQL", "React"],
+    "projectDescription": "(Work in progress) A self-hosted tool for anglers to record their fishing trips, catches, and locations.",
+    "projectGithubUrl": "mlfbvr/loghook"
+  },
+  {
+    "category": "Personal Projects",
+    "projectScreenshot": "projects/dotfiles.png",
+    "projectTitle": "dotfiles",
+    "projectTechnologies": ["Bash", "Perl", "Stow", "Markdown"],
+    "projectDescription": "What kind of nerd doesn't share their dotfiles?",
+    "projectGithubUrl": "mlfbvr/dotfiles"
+  },
+  {
+    "category": "Personal Projects",
+    "projectScreenshot": "projects/dothist.png",
+    "projectTitle": "Do Thist",
+    "projectTechnologies": [],
+    "projectDescription": "(Work in progress) A simple todo list application for families or small offices to share tasks and stay organized."
+  },
+  {
+    "category": "Personal Projects",
+    "projectScreenshot": "projects/na.png",
+    "projectTitle": "PodHub",
+    "projectTechnologies": [],
+    "projectDescription": "(Work in progress) Media ingestion and lifecycle management system"
+  },
+  {
+    "category": "Personal Projects",
+    "projectScreenshot": "projects/castnotes.png",
+    "projectTitle": "CastNotes",
+    "projectTechnologies": ["Python", "Django", "PostgreSQL", "GCP"],
+    "projectDescription": "(Work in progress) A self-hosted tool for anglers to record their fishing trips, catches, and locations.",
+    "projectGithubUrl": "mlfbvr/castnotes"
+  },
+  {
+    "category": "Professional Projects",
+    "projectScreenshot": "projects/na.png",
+    "projectTitle": "Customer Troubleshooting",
+    "projectTechnologies": ["React", "Express", "MySQL", "Rest", "Redis"],
+    "projectDescription": "Web-based tool to assist customer support representatives in diagnosing and resolving customer issues more efficiently by giving them a consolidated view of customer data, network activity and potential problems."
+  },
+  {
+    "category": "Professional Projects",
+    "projectScreenshot": "projects/na.png",
+    "projectTitle": "Billing Auditing Process",
+    "projectTechnologies": ["Perl", "GCP", "MySQL"],
+    "projectDescription": "A billing auditing process designed to validate and verify billing records, ensuring accuracy and compliance with billing policies, as well as produce reports used for monthly and annual corporate and financial audit reviews."
+  },
+  {
+    "category": "Professional Projects",
+    "projectScreenshot": "projects/na.png",
+    "projectTitle": "Log Ingestion system",
+    "projectTechnologies": ["Perl", "Python", "Logstash", "OpenShift", "Java"],
+    "projectDescription": "A log ingestion and parsing system designed to handle large volumes of real-time log data from various sources, parse the logs into structured formats, and store them for efficient retrieval and analysis."
+  },
+  {
+    "category": "Professional Projects",
+    "projectScreenshot": "projects/na.png",
+    "projectTitle": "Anomaly Detection System",
+    "projectTechnologies": ["Perl", "C++", "MySQL", "Redis", "MongoDB"],
+    "projectDescription": "An anomaly detection system designed to identify unusual patterns in real-time data streams, using statistical models and machine learning algorithms to flag potential anomalies for further investigation."
+  }
+]

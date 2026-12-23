@@ -1,22 +1,10 @@
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faEnvelope, faRss } from '@fortawesome/free-solid-svg-icons';
-import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
-import { Link } from 'react-router';
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faEnvelope, faRss } from "@fortawesome/free-solid-svg-icons";
+import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { Link } from "react-router";
 
-import Logo from '@/components/logo/Logo';
-
-const MenuButton = () => {
-  return (
-    <label
-      htmlFor="menu-toggle"
-      className="cursor-pointer w-8 h-8 border border-slate-700 rounded-lg flex flex-col justify-center items-center p-2 lg:hidden"
-    >
-      <span className="border rounded-xs w-full my-0.5"></span>
-      <span className="border rounded-xs w-full my-0.5"></span>
-      <span className="border rounded-xs w-full my-0.5"></span>
-    </label>
-  );
-};
+import Logo from "@/components/logo/Logo";
+import MenuButton from "@/components/menubutton/MenuButton";
 
 const Header = () => {
   return (
@@ -26,7 +14,7 @@ const Header = () => {
         <div className="w-11/12 flex justify-between lg:justify-start items-center space-x-2 mr-0">
           <Logo />
           <span className="text-xl font-black text-center">
-            Martin Lefebvre{' '}
+            Martin Lefebvre{" "}
             <span className="text-md font-thin hidden md:inline lg:hidden">
               Full Stack Developer
             </span>
