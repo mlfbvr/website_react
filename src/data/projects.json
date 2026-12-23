@@ -3,9 +3,14 @@
     "category": "Personal Projects",
     "projectScreenshot": "projects/mlcom.png",
     "projectTitle": "MartinLefebvre.com",
-    "projectTechnologies": ["ReactJS", "TypeScript", "React Router", "GCP"],
+    "projectTechnologies": [
+      "ReactJS",
+      "TypeScript",
+      "React Router",
+      "TailwindCSS"
+    ],
     "projectDescription": "(This Website) A personal portfolio website built with ReactJS and React Router to showcase my skills, projects, and experience as a full-stack developer.",
-    "projectGithubUrl": "mlfbvr/castnotes"
+    "projectGithubUrl": "mlfbvr/website_react"
   },
   {
     "category": "Personal Projects",
